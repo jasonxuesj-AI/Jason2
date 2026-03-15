@@ -1,0 +1,5 @@
+{
+  "name": "Alice Try-On",
+  "description": "Upload a model photo and a clothing photo to see a virtual try-on effect using Gemini 3.1 Flash Image.",
+  "requestFramePermissions": []
+}
