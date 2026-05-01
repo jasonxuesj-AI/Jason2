@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单机坦克大战</title>
+  <link rel="stylesheet" href="./tank-battle.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="play-area" aria-label="坦克大战游戏区域">
+      <canvas id="gameCanvas" width="832" height="832" aria-label="游戏画布"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>单机坦克大战</h1>
+        <p>守住基地，清空敌方坦克。</p>
+        <button id="startButton" class="primary-button" type="button">开始游戏</button>
+      </div>
+    </section>
+
+    <aside class="hud" aria-label="游戏状态">
+      <div class="hud__title">
+        <span>Battle City</span>
+        <strong>单机版</strong>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat">
+          <span>分数</span>
+          <strong id="scoreValue">0</strong>
+        </div>
+        <div class="stat">
+          <span>最高</span>
+          <strong id="bestValue">0</strong>
+        </div>
+        <div class="stat">
+          <span>生命</span>
+          <strong id="livesValue">3</strong>
+        </div>
+        <div class="stat">
+          <span>关卡</span>
+          <strong id="levelValue">1</strong>
+        </div>
+        <div class="stat">
+          <span>敌军</span>
+          <strong id="enemyValue">0</strong>
+        </div>
+        <div class="stat">
+          <span>状态</span>
+          <strong id="stateValue">待命</strong>
+        </div>
+      </div>
+
+      <div class="tool-row">
+        <button id="pauseButton" class="icon-button" type="button" title="暂停/继续" aria-label="暂停或继续">⏸</button>
+        <button id="restartButton" class="icon-button" type="button" title="重新开始" aria-label="重新开始">↻</button>
+        <button id="soundButton" class="icon-button" type="button" title="声音开关" aria-label="声音开关">♪</button>
+      </div>
+
+      <div class="legend" aria-label="地形">
+        <i class="brick" title="砖墙"></i>
+        <i class="steel" title="钢墙"></i>
+        <i class="water" title="水域"></i>
+        <i class="forest" title="草丛"></i>
+        <i class="ice" title="冰面"></i>
+      </div>
+
+      <div class="controls">
+        <div class="pad" aria-label="触屏控制">
+          <button data-dir="up" aria-label="向上">▲</button>
+          <button data-dir="left" aria-label="向左">◀</button>
+          <button data-dir="fire" class="fire" aria-label="开火">●</button>
+          <button data-dir="right" aria-label="向右">▶</button>
+          <button data-dir="down" aria-label="向下">▼</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="./tank-battle.js"></script>
+</body>
+</html>
